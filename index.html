@@ -271,6 +271,15 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
  .mbar .btn{min-height:46px;padding:0 16px;font-size:15px}
  .mbar .btn span{display:none}
 }
+
+/* demo link notice */
+.demo-tip{display:block;flex-basis:100%;width:100%;margin-top:8px;font:600 12.5px/1.5 "IBM Plex Sans Arabic";color:#5A3A12;background:#FFF3DC;border:1px dashed #E3B04B;border-radius:10px;padding:7px 10px;text-align:center}
+.demo-tip-fixed{position:fixed;top:104px;inset-inline:0;width:auto;max-width:420px;margin-inline:auto;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.18);border-radius:12px;background:#FFF3DC}
+.demo-tip-fixed.at-bottom{top:auto;bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+.waout{margin-top:12px;background:#F3FBF6;border:1px solid #BEE8CC;border-radius:14px;padding:12px}
+.waout h4{font:700 13.5px "IBM Plex Sans Arabic";color:#0B6B36;margin:0}
+.waout pre{white-space:pre-wrap;word-break:break-word;font:14px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;margin:8px 0 0;color:#1B2B22;max-height:260px;overflow:auto}
+.waout .wn{margin-top:8px;font:600 12.5px/1.5 "IBM Plex Sans Arabic";color:#5A3A12;background:#FFF3DC;border:1px dashed #E3B04B;border-radius:10px;padding:7px 10px}
 </style>
 </head>
 <body>
@@ -294,8 +303,8 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
 <div class="stick">
   <div class="topbar">
     <div class="in">
-      <a class="tel" href="tel:+201000001234"><svg><use href="#i-phone"/></svg> 0100 000 1234</a>
-      <a class="wab" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%81%D8%AD%D9%85%20%D9%88%D9%85%D9%84%D8%AD" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> واتساب</a>
+      <a class="tel" href="#" data-demo="1"><svg><use href="#i-phone"/></svg> 0100 000 1234</a>
+      <a class="wab" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> واتساب</a>
       <span class="dlv"><svg><use href="#i-truck"/></svg> <span class="dlv-lg">توصيل داخل كفر الشيخ — من ٢٥ ج</span><span class="dlv-sm">توصيل ٢٥ ج</span></span>
     </div>
   </div>
@@ -313,7 +322,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         <a href="#location">العنوان</a>
         <a href="#order">اطلب</a>
       </nav>
-      <a class="hbtn" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%81%D8%AD%D9%85%20%D9%88%D9%85%D9%84%D8%AD" target="_blank" rel="noopener">
+      <a class="hbtn" href="#" data-demo="1">
         <svg><use href="#i-wa"/></svg><span class="lg">اطلب على واتساب</span><span class="sm">اطلب</span>
       </a>
     </div>
@@ -329,7 +338,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
       <h1>مشويات مصرية على الفحم<em>طالعة سخنة من عندنا</em></h1>
       <p class="lead">كباب وكفتة وريش وشيش طاووق، على فحم حقيقي وبنشويها بعد ما تطلبها. تاخدها استلام من الفرع، أو نوصّلهالك في كفر الشيخ في حدود ٤٥ دقيقة.</p>
       <div class="acts">
-        <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%81%D8%AD%D9%85%20%D9%88%D9%85%D9%84%D8%AD" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
+        <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
         <a class="btn btn-ghost" href="#menu"><svg><use href="#i-list"/></svg> شوف المنيو</a>
       </div>
       <div class="facts">
@@ -357,7 +366,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         <h2>اللي الناس بتطلبه كل يوم</h2>
         <p class="lead">أربع حاجات بتتكرر في الأوردرات أكتر من غيرها. السعر النهائي مكتوب، ومفيش مفاجآت في الفاتورة.</p>
       </div>
-      <a class="btn btn-out btn-wa" style="background:var(--wa);color:#06331A;border-color:transparent" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%81%D8%AD%D9%85%20%D9%88%D9%85%D9%84%D8%AD" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
+      <a class="btn btn-out btn-wa" style="background:var(--wa);color:#06331A;border-color:transparent" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
     </div>
     <div class="best">
       <a class="bcard" href="#menu"><span class="tag">الأكثر طلبًا</span><img src="kebab.jpg" alt="أسياخ كباب بلدي على الفحم" loading="lazy"><span class="bb"><b>كباب مشوي</b><span>ربع كيلو — لحم بلدي مفروم</span></span><span class="pr">١٨٠ ج</span></a>
@@ -374,9 +383,9 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
       <div>
         <span class="eyebrow">المنيو</span>
         <h2>المنيو بالسعر قدامك</h2>
-        <p class="lead">خمس أقسام: مشويات، فراخ، ساندويتشات، مقبلات، ومشروبات. دوس «أضف للطلب» على أي حاجة، والطلب يتجمّع تحت وتابع بيه على واتساب.</p>
+        <p class="lead">خمس أقسام: مشويات، فراخ، ساندويتشات، مقبلات، ومشروبات. دوس «أضف للطلب» على أي حاجة، والطلب يتجمّع تحت وبتشوف الرسالة جاهزة.</p>
       </div>
-      <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%81%D8%AD%D9%85%20%D9%88%D9%85%D9%84%D8%AD" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
+      <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اطلب على واتساب</a>
     </div>
 
     <div class="catnav" aria-label="انتقل لقسم">
@@ -536,7 +545,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         <h2>لمّة العيلة على طبق واحد</h2>
         <p class="lead">وجبات محسوبة بالطبق، بتنفع للغدا الجامع والزيارات. الكميات مكتوبة، والسعر شامل كل حاجة في الوجبة.</p>
       </div>
-      <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اسأل عن الوجبات</a>
+      <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اسأل عن الوجبات</a>
     </div>
     <div class="ogrid">
       <article class="offer">
@@ -586,8 +595,8 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         </ul>
       </div>
       <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px">
-        <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اسأل عن التوصيل</a>
-        <a class="btn btn-out" href="tel:+201000001234"><svg><use href="#i-phone"/></svg> اتصل بالفرع</a>
+        <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اسأل عن التوصيل</a>
+        <a class="btn btn-out" href="#" data-demo="1"><svg><use href="#i-phone"/></svg> اتصل بالفرع</a>
       </div>
     </div>
     <div class="box">
@@ -616,7 +625,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
       <div class="it"><svg><use href="#i-clock"/></svg><div><b>مفتوح يوميًا</b><span>من ١٢ الظهر لحد ٢ بعد نص الليل (الجمعة من ١ الظهر)</span></div></div>
       <div class="acts">
         <a class="btn btn-ember" href="https://www.google.com/maps/search/?api=1&query=Kafr+El+Sheikh" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg> افتح في خرائط جوجل</a>
-        <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اسأل على العنوان</a>
+        <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اسأل على العنوان</a>
       </div>
     </div>
     <div class="mapwrap">
@@ -633,7 +642,7 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         <h2>الناس بتقول إيه</h2>
         <p class="lead">التقييمات دي عيّنة مكتوبة للعرض، مش تقييمات حقيقية. في النسخة الحقيقية بتتحط تقييمات جوجل أو فيسبوك بتاعت المطعم.</p>
       </div>
-      <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اطلب وجرّب</a>
+      <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اطلب وجرّب</a>
     </div>
     <div class="rgrid">
       <article class="rc">
@@ -660,16 +669,16 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
   <div class="in">
     <div>
       <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">اطلب</span>
-      <h2>جهّز طلبك هنا، وابعته على واتساب</h2>
-      <p class="lead">اختار الأصناف من المنيو فوق، أو اكتب اللي عايزه. الرسالة بتطلع جاهزة بالأصناف والكميات والإجمالي، وبتوصلنا على واتساب مباشرة.</p>
+      <h2>جهّز طلبك هنا، وشوف الرسالة جاهزة</h2>
+      <p class="lead">اختار الأصناف من المنيو فوق، أو اكتب اللي عايزه. الرسالة بتطلع جاهزة بالأصناف والكميات والإجمالي وبتتعرض هنا في الصفحة. في النسخة الحقيقية بتتبعت على واتساب المطعم.</p>
       <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px">
-        <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> اتكلم معانا على واتساب</a>
-        <a class="btn btn-ghost" href="tel:+201000001234"><svg><use href="#i-phone"/></svg> 0100 000 1234</a>
+        <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> اتكلم معانا على واتساب</a>
+        <a class="btn btn-ghost" href="#" data-demo="1"><svg><use href="#i-phone"/></svg> 0100 000 1234</a>
       </div>
     </div>
     <div class="panel">
       <h3>طلبك</h3>
-      <p class="hint">الأسعار بالجنيه، ورسوم التوصيل بتتحدد على واتساب حسب المنطقة.</p>
+      <p class="hint">الأسعار بالجنيه، ورسوم التوصيل بتتحدد حسب المنطقة (في النسخة الحقيقية على واتساب).</p>
       <ul class="cart" id="cart"><li class="empty">لسه مفيش حاجة في الطلب. دوس «أضف للطلب» على أي صنف من المنيو.</li></ul>
       <div class="total"><span>الإجمالي (قبل التوصيل)</span><b id="total">٠ ج</b></div>
       <form class="frm" id="orderForm" novalidate>
@@ -687,8 +696,13 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
         </div>
         <div><label for="faddr">العنوان بالتفصيل</label><input id="faddr" name="address" type="text" placeholder="اسم الشارع، رقم العمارة، الدور"></div>
         <div><label for="fnotes">ملاحظات</label><textarea id="fnotes" name="notes" placeholder="مثلاً: من غير شطة، أو الشوي يكون خفيف"></textarea></div>
-        <button class="btn btn-wa send" type="submit"><svg><use href="#i-wa"/></svg> ابعت الطلب على واتساب</button>
-        <p class="note">الزرار بيفتح واتساب برسالة فيها الطلب كامل — مش بيبعت حاجة لوحده. الأرقام والعنوان في النموذج وهمية للعرض.</p>
+        <button class="btn btn-wa send" type="submit"><svg><use href="#i-wa"/></svg> اعرض الرسالة</button>
+        <div class="waout" id="waOut" hidden>
+          <h4>الرسالة اللي كانت هتتبعت على واتساب (نموذج — مش هتتبعت)</h4>
+          <pre id="waText"></pre>
+          <p class="wn">ده نموذج تجريبي — الأرقام والطلب مش شغالين. مفيش رسالة بتتبعت لأي حد.</p>
+        </div>
+        <p class="note">الزرار بيعرض الرسالة هنا في الصفحة — مفيش واتساب ولا إرسال حقيقي في النموذج. الأرقام والعنوان وهمية للعرض.</p>
       </form>
     </div>
   </div>
@@ -718,8 +732,8 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
       <a href="#menu">المنيو</a><a href="#offers">العروض</a><a href="#delivery">التوصيل</a><a href="#location">العنوان</a><a href="#order">اطلب</a>
     </div>
     <div style="display:flex;gap:10px">
-      <a class="btn btn-wa" style="min-height:44px;font-size:14.5px" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> واتساب</a>
-      <a class="btn btn-ghost" style="min-height:44px;font-size:14.5px" href="tel:+201000001234"><svg><use href="#i-phone"/></svg> اتصل</a>
+      <a class="btn btn-wa" style="min-height:44px;font-size:14.5px" href="#" data-demo="1"><svg><use href="#i-wa"/></svg> واتساب</a>
+      <a class="btn btn-ghost" style="min-height:44px;font-size:14.5px" href="#" data-demo="1"><svg><use href="#i-phone"/></svg> اتصل</a>
     </div>
   </div>
   <div class="in">
@@ -729,8 +743,8 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
 
 <div class="mbar">
   <div class="t"><b>عايز تطلب؟</b>منيو وأسعار مكتوبة</div>
-  <a class="btn btn-out" style="color:#fff;border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.08)" href="tel:+201000001234"><svg><use href="#i-phone"/></svg><span>اتصل</span></a>
-  <a class="btn btn-wa" href="https://wa.me/201000001234?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>واتساب</span></a>
+  <a class="btn btn-out" style="color:#fff;border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.08)" href="#" data-demo="1"><svg><use href="#i-phone"/></svg><span>اتصل</span></a>
+  <a class="btn btn-wa" href="#" data-demo="1"><svg><use href="#i-wa"/></svg><span>واتساب</span></a>
 </div>
 
 <script type="application/ld+json">
@@ -860,8 +874,34 @@ footer .legal b{display:inline;font:600 12.5px "IBM Plex Sans Arabic";color:#C9B
     if(addr){lines.push("العنوان: "+addr)}
     if(notes){lines.push("ملاحظات: "+notes)}
     lines.push("(الطلب جاي من الموقع)");
-    var url="https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(lines.join("\n"));
-    window.open(url,"_blank","noopener");
+    var out=document.getElementById("waOut"), txt=document.getElementById("waText");
+    txt.textContent=lines.join("\n");
+    out.hidden=false;
+    out.scrollIntoView({behavior:"smooth",block:"nearest"});
+  });
+
+  /* demo links: no real call or chat */
+  var TIP="ده نموذج تجريبي — الأرقام والطلب مش شغالين";
+  function showTip(el){
+    var olds=document.querySelectorAll(".demo-tip");
+    for(var i=0;i<olds.length;i++){olds[i].parentNode.removeChild(olds[i])}
+    var tip=document.createElement("div");
+    tip.className="demo-tip";tip.setAttribute("role","status");tip.textContent=TIP;
+    var host=el.closest("header,.mbar,.topbar");
+    if(host){
+      tip.classList.add("demo-tip-fixed");
+      if(host.classList.contains("mbar")){tip.classList.add("at-bottom")}
+      document.body.appendChild(tip);
+    }else{
+      el.parentNode.insertBefore(tip,el.nextSibling);
+    }
+    setTimeout(function(){if(tip.parentNode){tip.parentNode.removeChild(tip)}},7000);
+  }
+  document.addEventListener("click",function(e){
+    var el=e.target.closest("[data-demo]");
+    if(!el)return;
+    e.preventDefault();
+    showTip(el);
   });
   render();
 })();
